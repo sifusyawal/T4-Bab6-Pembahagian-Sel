@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Kuiz pembahagian sel</title>
+<meta name="claude:search" content="Kuiz interaktif dwibahasa (Bahasa Melayu dan Inggeris) tentang pembahagian sel. Pelajar menjawab tujuh soalan objektif aneka pilihan dengan rajah, menerima maklum balas serta penerangan serta-merta, kemudian melihat markah dan mengulang soalan yang salah. Cell division, mitosis and meiosis MCQ quiz, BioDrills Bab 6.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Grandstander:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc9d6,#2b1030);--ink:light-dark(#2d0f3a,#ffeaf0);--card:light-dark(#fff,#3d1a44);--deep:light-dark(#4a1a5e,#1c0821);--soft:light-dark(#5f4169,#dcb9d2);--line:light-dark(#cda6c4,#7b5183);--pick:light-dark(#4a1a5e,#ffc9d6);--onpick:light-dark(#fff,#2b1030);--ok:light-dark(#00704a,#5fe0a8);--okbg:light-dark(#d5f5e5,#12432f);--no:light-dark(#b3132f,#ff9aa8);--nobg:light-dark(#ffe1e3,#5a1526)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--deep);color:#fff}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px}
+h1,h2,b.l,.big{font-family:Grandstander,"Trebuchet MS",sans-serif;line-height:1.1}
+h1{font-size:32px;margin:0;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{width:44px;height:44px;border-radius:50%;border:2px solid #b48bc2;background:none;color:#fff;font:700 16px "Atkinson Hyperlegible",sans-serif;cursor:pointer;padding:0}
+nav button.ok{background:#5fe0a8;border-color:#5fe0a8;color:#0c2b1e}
+nav button.no{background:#ff9aa8;border-color:#ff9aa8;color:#3d0712}
+nav button[aria-current]{outline:3px solid #fff;outline-offset:-7px}
+nav button.ok[aria-current],nav button.no[aria-current]{outline-color:#2d0f3a}
+main{padding-block:28px 48px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:600;margin:0;text-wrap:balance}
+h2:focus{outline:0}
+i{color:var(--soft)}
+.en{margin:6px 0 0;font-style:italic;color:var(--soft)}
+.st{margin:0 0 14px}.st p{margin:0;max-width:68ch}
+.fig{background:#fff;color:#2d0f3a;border-radius:18px;padding:16px;margin:0;display:grid;place-items:center;align-content:center}
+.fig img{width:100%;max-width:520px;height:auto;display:block}
+.cols{display:grid;gap:20px;margin-top:20px}
+.cols.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.ops{display:grid;gap:10px;align-content:start}
+.ops.pic{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.op{display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:64px;padding:10px 14px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;font:inherit;line-height:1.35;cursor:pointer}
+.op span{flex:1}.op i{display:block}
+.op b.l{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pick);color:var(--onpick);font-size:20px;padding-top:3px}
+.op img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;padding:8px;display:block}
+.op em{display:block;font-style:normal;font-weight:700}
+@media(hover:hover){.op:not(:disabled):hover{border-color:var(--pick)}}
+.op:disabled{cursor:default;opacity:1}
+.op.ok{border-color:var(--ok);background:var(--okbg)}.op.ok em{color:var(--ok)}
+.op.no{border-color:var(--no);background:var(--nobg)}.op.no em{color:var(--no)}
+button:focus-visible{outline:3px solid var(--pick);outline-offset:3px}
+header button:focus-visible{outline-color:#fff}
+.box{border:2px solid var(--ink);padding:12px 14px;border-radius:6px}
+#fb{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--okbg)}#fb.no{background:var(--nobg)}
+#fb p{margin:4px 0 0;max-width:70ch}#fb strong{font-size:19px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid var(--pick);background:none;color:var(--ink);font:700 17px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.btn.p{background:var(--pick);color:var(--onpick)}
+.fig table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35;text-align:center}.fig th,.fig td{border:1px solid #2d0f3a;padding:6px 4px}.fig th:empty{border:0}.fig table i{display:block;color:#5f4169;font-weight:400}@media(max-width:480px){.fig:has(table){padding:10px 8px}.fig table{font-size:13px}}
+.ops.wide .op img{height:auto}sub{line-height:0}@media(max-width:480px){.ops.wide .op{flex-direction:column;align-items:stretch;gap:8px;padding:10px}.ops.wide .op img{padding:4px}}
+.big{font-size:clamp(84px,18vw,150px);font-weight:800;margin:0}
+.rev{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.rev button{height:100%}
+@media(max-width:480px){.op img{height:140px}.ops.pic{grid-template-columns:repeat(2,minmax(0,1fr))}.ops.pic .op{flex-direction:column;align-items:stretch;padding:10px}.ops.pic .op b.l{align-self:start}}
+</style></head><body>
+<header><div class="w"><h1>Kuiz pembahagian sel</h1><nav id="nav" aria-label="Soalan"></nav></div></header>
+<main class="w">
+<section id="quiz"><div id="q"></div><div id="fb" role="status" hidden></div>
+<div class="act"><button class="btn" id="prev">Sebelum</button><button class="btn p" id="next">Seterusnya</button></div></section>
+<section id="res" hidden></section>
+</main>
+<script>
+{
+const Q=[
+{s:'Rajah 4 menunjukkan suatu proses yang berlaku dalam kitar sel.',se:'Diagram 4 shows a process that occurs in a cell cycle.',q:'Antara yang berikut, pada fasa manakah proses T berlaku?',e:'In which of the following phases does process T take place?',img:'q1',alt:'Proses T menukarkan satu kromosom dengan satu kromatid kepada satu kromosom dengan dua kromatid kembar',o:[['S',''],['G<sub>1</sub>',''],['G<sub>2</sub>',''],['M','']],k:0,
+ x:'Proses T ialah replikasi DNA. Selepas replikasi, kromosom terdiri daripada dua kromatid kembar yang bercantum pada sentromer. Proses ini berlaku pada fasa S, iaitu fasa sintesis DNA.'},
+{s:'Rajah 3 menunjukkan satu kitar sel.',se:'Diagram 3 shows a cell cycle.',q:'Antara fasa A, B, C dan D, yang manakah terlibat dalam pengumpulan tenaga?',e:'Which phase labelled A, B, C or D is involved in the accumulation of energy?',img:'q2',alt:'Kitar sel dengan empat fasa mengikut urutan A, B, C dan D. Fasa D paling kecil',o:[['Fasa A','Phase A'],['Fasa B','Phase B'],['Fasa C','Phase C'],['Fasa D','Phase D']],k:2,
+ x:'Mengikut arah anak panah, A ialah fasa G<sub>1</sub>, B fasa S, C fasa G<sub>2</sub> dan D fasa M. Pada fasa G<sub>2</sub>, sel mengumpul tenaga dan membuat persediaan terakhir sebelum membahagi.'},
+{s:'Rajah 7 menunjukkan proses pembahagian sel oleh satu organisma yang mempunyai 30 kromosom.',se:'Diagram 7 shows the process of cell division by an organism that has 30 chromosomes.',q:'Berapakah bilangan kromosom organisma S dan T selepas pembahagian tersebut?',e:'How many chromosomes are there in organisms S and T after the division?',img:'q3',alt:'Hydra membentuk tunas yang membesar lalu terpisah. Induk dilabel organisma S dan anak dilabel organisma T',o:[['S: 30, T: 30',''],['S: 30, T: 15',''],['S: 15, T: 15',''],['S: 15, T: 30','']],k:0,
+ x:'Hydra membiak secara aseks melalui pertunasan, yang melibatkan mitosis. Mitosis mengekalkan bilangan kromosom, jadi induk S dan anak T masing-masing mempunyai 30 kromosom.'},
+{q:'Apakah proses yang melibatkan pembahagian nukleus?',e:'What is the process that involves nuclear division?',o:[['Meiosis I','Meiosis I'],['Meiosis II','Meiosis II'],['Sitokinesis','Cytokinesis'],['Kariokinesis','Karyokinesis']],k:3,
+ x:'Kariokinesis ialah istilah bagi pembahagian nukleus. Sitokinesis pula ialah pembahagian sitoplasma, yang berlaku selepas kariokinesis.'},
+{q:'Antara yang berikut, yang manakah benar mengenai kariokinesis dan sitokinesis?',e:'Which of the following is true about karyokinesis and cytokinesis?',o:[
+ ['Kariokinesis: Berlaku pada fasa M<br>Sitokinesis: Berlaku pada fasa G<sub>1</sub>','Karyokinesis: Occurs in M phase<br>Cytokinesis: Occurs in G<sub>1</sub> phase'],
+ ['Kariokinesis: Pembahagian nukleus<br>Sitokinesis: Pembahagian sitoplasma','Karyokinesis: Division of the nucleus<br>Cytokinesis: Division of the cytoplasm'],
+ ['Kariokinesis: Hanya berlaku dalam mitosis<br>Sitokinesis: Hanya berlaku dalam meiosis','Karyokinesis: Only occurs in mitosis<br>Cytokinesis: Only occurs in meiosis'],
+ ['Kariokinesis: Sintesis protein berlaku<br>Sitokinesis: Sintesis DNA berlaku','Karyokinesis: Protein synthesis occurs<br>Cytokinesis: DNA synthesis occurs']],k:1,
+ x:'Kariokinesis membahagikan nukleus dan sitokinesis membahagikan sitoplasma. Kedua-duanya berlaku pada fasa M, sama ada dalam mitosis atau meiosis. Sintesis DNA pula berlaku pada fasa S.'},
+{s:'Rajah 5 menunjukkan sel pada satu peringkat meiosis.',se:'Diagram 5 shows a cell at one particular stage of meiosis.',q:'Antara berikut, yang manakah merupakan hasil akhir daripada pembahagian sel tersebut?',e:'Which of the following is the final result of the division of the cell?',img:'q6',alt:'Sel dengan empat kromosom: sepasang kromosom homolog yang panjang dan sepasang yang pendek',pic:1,o:['q6a','q6b','q6c','q6d'],k:3,
+ x:'Meiosis menghasilkan sel haploid. Sel asal mempunyai empat kromosom, jadi setiap sel anak menerima dua, iaitu satu daripada setiap pasangan homolog, seperti dalam D. B masih mempunyai empat kromosom dan C hanya satu. A menunjukkan pertukaran segmen yang tidak terdapat pada kromosom sel asal.'},
+{s:'Rajah 8 menunjukkan fasa-fasa berbeza bagi suatu kitar sel.',se:'Diagram 8 shows the different phases of a cell cycle.',q:'Antara yang berikut, urutan yang manakah betul menunjukkan fasa yang berlaku di T?',e:'Which of the following sequences correctly shows the phases that occur in T?',img:'q7',alt:'Kitar sel dengan sektor kecil berlabel T',pic:1,wide:1,o:['q7a','q7b','q7c','q7d'],k:1,
+ x:'T ialah mitosis. Urutannya ialah profase (kromosom menebal), metafase (kromosom tersusun di satah khatulistiwa), anafase (kromatid kembar ditarik ke kutub bertentangan) dan telofase (dua nukleus terbentuk).'}];
+const L='ABCD',$=i=>document.getElementById(i),KEY='kuiz-pembahagian-1';
+let s={a:Array(Q.length).fill(null),i:0,r:false};
+const good=d=>d&&Array.isArray(d.a)&&d.a.length===Q.length&&Q[d.i];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
+const left=()=>s.a.findIndex(v=>v===null);
+function draw(focus){
+ const done=left()<0;
+ $('nav').innerHTML=Q.map((q,n)=>{const v=s.a[n],c=v===null?'':v===q.k?'ok':'no';return `<button class="${c}" data-n="${n}" aria-label="Soalan ${n+1}${c?c==='ok'?', betul':', salah':''}"${!s.r&&n===s.i?' aria-current="true"':''}>${n+1}</button>`}).join('');
+ $('quiz').hidden=s.r;$('res').hidden=!s.r;
+ if(s.r)result();else{
+ const q=Q[s.i],v=s.a[s.i],fig=q.img?`<figure class="fig"><img src="img/${q.img}.png" alt="${q.alt}"></figure>`:q.tab?`<div class="fig"><table>${q.tab.map((r,i)=>`<tr>${r.map((c,j)=>{const g=i&&j?'td':'th',h=Array.isArray(c)?`${c[0]}<i lang="en">${c[1]}</i>`:c;return `<${g}>${h}</${g}>`}).join('')}</tr>`).join('')}</table></div>`:'';
+ const ops=q.o.map((o,n)=>{const c=v===null?'':n===q.k?'ok':n===v?'no':'';
+  return `<button class="op ${c}" data-o="${n}"${v===null?'':' disabled'}><b class="l">${L[n]}</b><span>${q.pic?`<img src="img/${o}.png" alt="Rajah ${L[n]}">`:`${o[0]}<i lang="en">${o[1]}</i>`}${c?`<em>${c==='ok'?'Jawapan betul':'Pilihan anda'}</em>`:''}</span></button>`}).join('');
+ $('q').innerHTML=(q.s?`<div class="st"><p>${q.s}</p><p class="en" lang="en">${q.se}</p></div>`:'')+(q.box?`<div class="st box"><p>${q.box[0]}</p><p class="en" lang="en">${q.box[1]}</p></div>`:'')+`<h2 tabindex="-1">${s.i+1}. ${q.q}</h2><p class="en" lang="en">${q.e}</p><div class="cols ${fig?'two':''}">${fig}<div class="ops ${q.wide?'wide':q.pic?'pic':''}">${ops}</div></div>`;
+ const f=$('fb');f.hidden=v===null;f.className=v===q.k?'':'no';
+ f.innerHTML=v===null?'':`<strong>${v===q.k?'Betul!':`Belum tepat. Jawapannya ${L[q.k]}.`}</strong><p>${q.x}</p>`;
+ $('prev').hidden=s.i===0;
+ $('next').textContent=done?(s.i===Q.length-1||v!==null&&!s.seen?'Lihat markah':'Seterusnya'):v===null?'Langkau':'Seterusnya';
+ }
+ if(focus){scrollTo(0,0);(s.r?$('res'):$('q')).querySelector('h2').focus({preventScroll:true})}
+ save();
+}
+function result(){
+ const n=s.a.filter((v,i)=>v===Q[i].k).length,p=Math.round(n/Q.length*100);
+ $('res').innerHTML=`<p class="big">${n}/${Q.length}</p><h2 tabindex="-1">${n===Q.length?'Semua betul. Syabas!':n>=6?'Bagus! Sedikit lagi untuk markah penuh.':n>=4?'Separuh jalan. Ulang soalan yang salah.':'Baca semula penerangan, kemudian cuba lagi.'}</h2><p>Markah anda ${p}%.</p><div class="act">${n<Q.length?'<button class="btn p" id="wrong">Ulang soalan yang salah</button>':''}<button class="btn" id="again">Mula semula</button></div><ul class="rev">${Q.map((q,i)=>{const ok=s.a[i]===q.k;return `<li><button class="op ${ok?'ok':'no'}" data-n="${i}"><b class="l">${i+1}</b><span>${q.q}<em>${ok?`Betul: ${L[q.k]}`:`Anda pilih ${L[s.a[i]]}, jawapan ${L[q.k]}`}</em></span></button></li>`}).join('')}</ul>`;
+}
+function pick(n){if(s.r||s.a[s.i]!==null||!Q[s.i].o[n])return;s.a[s.i]=n;if(left()<0)s.seen=false;draw();$('next').focus({preventScroll:true});$('fb').scrollIntoView({block:'nearest'})}
+function go(n){s.i=n;s.r=false;draw(true)}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o)pick(+b.dataset.o);
+ else if(b.dataset.n)go(+b.dataset.n);
+ else if(b.id==='prev')go(s.i-1);
+ else if(b.id==='next'){
+  if(left()<0){if(!s.seen||s.i===Q.length-1){s.seen=true;s.r=true;draw(true)}else go(s.i+1)}
+  else{let n=s.i;do n=(n+1)%Q.length;while(s.a[n]!==null);go(n)}
+ }
+ else if(b.id==='wrong'){s.a=s.a.map((v,i)=>v===Q[i].k?v:null);go(left())}
+ else if(b.id==='again'){s.a=s.a.map(()=>null);go(0)}
+});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.key.length!==1)return;const n=L.indexOf(e.key.toUpperCase());if(n>=0)pick(n)});
+const start=d=>{if(!good(d)){try{d=JSON.parse(localStorage.getItem(KEY))}catch{d=null}}if(good(d))s=d;if(s.r&&left()>=0)s.r=false;draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>s);
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
